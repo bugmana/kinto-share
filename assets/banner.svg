@@ -1,424 +1,439 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="title desc">
-  <title id="title">kinto-share — Multi-station Christmas car search</title>
-  <desc id="desc">A snowy Christmas night banner illustrating a multi-station search scanning booked KINTO stations to find an available Toyota Corolla Touring Sports kombi carrying a Christmas tree, with a corgi in a Santa hat ready for the trip.</desc>
+  <title id="title">kinto-share — Christmas drive from Stockholm to Sundsvall</title>
+  <desc id="desc">A snowy Christmas night scene showing a large white Toyota Corolla Touring Sports kombi with a Christmas tree on the roof and a corgi in a Santa hat riding inside, driving from Stockholm's skyline on the left toward Sundsvall and the Sundsvall Bridge on the right.</desc>
 
   <defs>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="960" height="320" rx="16"/>
     </clipPath>
-    <clipPath id="mapClip">
-      <rect x="0" y="0" width="332" height="272" rx="14"/>
+    <clipPath id="rearWindowClip">
+      <path d="M 116 32 L 194 31 L 190 73 L 106 73 Z"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Layered Nordic Night Sky -->
-    <rect x="0" y="0" width="960" height="320" fill="#0b1f2e"/>
-    <path d="M 0 110 Q 480 86 960 118 L 960 320 L 0 320 Z" fill="#0f283a"/>
-    <path d="M 0 178 Q 520 156 960 184 L 960 320 L 0 320 Z" fill="#14354a"/>
+    <!-- Layered Nordic Winter Night Sky -->
+    <rect x="0" y="0" width="960" height="320" fill="#091a28"/>
+    <path d="M 0 105 Q 480 82 960 112 L 960 320 L 0 320 Z" fill="#0e2638"/>
+    <path d="M 0 172 Q 500 150 960 178 L 960 320 L 0 320 Z" fill="#15374d"/>
 
-    <!-- Crescent Moon & Soft Concentric Glow -->
-    <circle cx="854" cy="60" r="62" fill="#9ad8e8" opacity="0.06"/>
-    <circle cx="854" cy="60" r="40" fill="#fff5cc" opacity="0.11"/>
-    <path d="M 862 38 A 23 23 0 1 0 874 75 A 19 19 0 1 1 862 38 Z" fill="#fff5cc"/>
+    <!-- Crescent Moon & Soft Glow -->
+    <circle cx="868" cy="54" r="56" fill="#9ad8e8" opacity="0.06"/>
+    <circle cx="868" cy="54" r="36" fill="#fff5cc" opacity="0.11"/>
+    <path d="M 876 33 A 21 21 0 1 0 887 67 A 17.5 17.5 0 1 1 876 33 Z" fill="#fff5cc"/>
 
     <!-- Stars -->
-    <g fill="#fff8dc" opacity="0.85">
-      <circle cx="406" cy="34" r="1.4"/>
-      <circle cx="478" cy="24" r="1.2"/>
-      <circle cx="564" cy="40" r="1.6"/>
-      <circle cx="654" cy="26" r="1.3"/>
-      <circle cx="742" cy="44" r="1.6"/>
-      <circle cx="788" cy="28" r="1.2"/>
-      <circle cx="916" cy="34" r="1.4"/>
+    <g fill="#fff8dc" opacity="0.82">
+      <circle cx="48" cy="36" r="1.3"/>
+      <circle cx="142" cy="24" r="1.5"/>
+      <circle cx="248" cy="42" r="1.2"/>
+      <circle cx="352" cy="28" r="1.6"/>
+      <circle cx="468" cy="22" r="1.3"/>
+      <circle cx="585" cy="38" r="1.5"/>
+      <circle cx="688" cy="26" r="1.3"/>
+      <circle cx="774" cy="44" r="1.6"/>
+      <circle cx="924" cy="32" r="1.3"/>
     </g>
 
-    <!-- Distant Snowy Hills -->
-    <path d="M 0 232 Q 180 194 370 220 T 700 208 T 960 224 L 960 320 L 0 320 Z" fill="#89b1c9" opacity="0.58"/>
-    <path d="M 330 236 Q 530 208 740 226 T 960 218 L 960 320 L 330 320 Z" fill="#b4d3e6" opacity="0.65"/>
-
-    <!-- Background Snow-Dusted Pine Trees -->
+    <!-- ===================================================== -->
+    <!-- LEFT BACKGROUND: STOCKHOLM SKYLINE (Stadshuset + Old Town) -->
+    <!-- ===================================================== -->
     <g>
-      <!-- Mid-left pines -->
-      <polygon points="384,230 402,168 420,230" fill="#14443b"/>
-      <polygon points="390,206 402,168 414,206" fill="#1c5c50"/>
-      <polygon points="396,184 402,168 408,184" fill="#e6f3fa"/>
+      <!-- Distant waterfront haze -->
+      <rect x="0" y="218" width="320" height="30" fill="#0b2030"/>
 
-      <polygon points="414,232 426,194 438,232" fill="#103730"/>
-      <polygon points="421,206 426,194 431,206" fill="#e6f3fa"/>
+      <!-- Left historic blocks -->
+      <rect x="12" y="182" width="44" height="40" fill="#132c3e"/>
+      <polygon points="10,182 34,166 58,182" fill="#19384d"/>
+      <path d="M 12 181 L 34 167 L 56 181" fill="none" stroke="#dcecf5" stroke-opacity="0.7" stroke-width="2"/>
 
-      <!-- Far-right pines -->
-      <polygon points="880,232 900,164 920,232" fill="#14443b"/>
-      <polygon points="886,206 900,164 914,206" fill="#1e6356"/>
-      <polygon points="894,180 900,164 906,180" fill="#e6f3fa"/>
-
-      <polygon points="914,234 929,188 944,234" fill="#103730"/>
-      <polygon points="924,199 929,188 934,199" fill="#e6f3fa"/>
-    </g>
-
-    <!-- Snowy Foreground -->
-    <path d="M 0 242 Q 250 228 495 238 T 960 234 L 960 320 L 0 320 Z" fill="#e7f3fa"/>
-    <path d="M 0 264 Q 280 250 560 262 T 960 256 L 960 320 L 0 320 Z" fill="#d3e6f2"/>
-
-    <!-- Winter Road (E4 strip) -->
-    <path d="M 358 282 Q 610 268 960 278 L 960 320 L 342 320 Z" fill="#2c3f4d"/>
-    <path d="M 378 300 Q 625 288 946 297" fill="none" stroke="#dcebf4" stroke-width="2.4" stroke-dasharray="14 12" opacity="0.58"/>
-
-    <!-- ===================================================== -->
-    <!-- LEFT PANEL: Multi-Station Search Map                  -->
-    <!-- ===================================================== -->
-    <g transform="translate(24, 24)">
-      <g clip-path="url(#mapClip)">
-        <!-- Frosted Map Card -->
-        <rect x="0" y="0" width="332" height="272" rx="14" fill="#0d2433"/>
-
-        <!-- Map Grid Lines -->
-        <g stroke="#389fb5" stroke-opacity="0.16" stroke-width="1">
-          <line x1="0" y1="68" x2="332" y2="68"/>
-          <line x1="0" y1="136" x2="332" y2="136"/>
-          <line x1="0" y1="204" x2="332" y2="204"/>
-          <line x1="83" y1="0" x2="83" y2="272"/>
-          <line x1="166" y1="0" x2="166" y2="272"/>
-          <line x1="249" y1="0" x2="249" y2="272"/>
-        </g>
-
-        <!-- Stylized E4 North Corridor on Map -->
-        <path d="M 122 260 C 142 204, 174 162, 224 104 C 242 82, 258 62, 276 26" fill="none" stroke="#4ea8be" stroke-opacity="0.34" stroke-width="4" stroke-linecap="round"/>
-
-        <!-- Soft Radar Rings Centered on Råsunda -->
-        <circle cx="140" cy="176" r="112" fill="#00708d" opacity="0.10"/>
-        <circle cx="140" cy="176" r="78" fill="#38b2ac" opacity="0.10"/>
-        <circle cx="140" cy="176" r="42" fill="#38b2ac" opacity="0.12"/>
-        <circle cx="140" cy="176" r="42" fill="none" stroke="#38b2ac" stroke-opacity="0.52" stroke-width="1.2" stroke-dasharray="4 4"/>
-        <circle cx="140" cy="176" r="82" fill="none" stroke="#38b2ac" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="5 5"/>
-        <circle cx="140" cy="176" r="116" fill="none" stroke="#38b2ac" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
-
-        <!-- Search Fan-out Lines to Multiple Stations -->
-        <g stroke-width="1.5" stroke-dasharray="3 3">
-          <line x1="140" y1="176" x2="90" y2="144" stroke="#f56565" stroke-opacity="0.72"/>
-          <line x1="140" y1="176" x2="164" y2="138" stroke="#f56565" stroke-opacity="0.72"/>
-          <line x1="140" y1="176" x2="82" y2="208" stroke="#f56565" stroke-opacity="0.72"/>
-          <line x1="140" y1="176" x2="206" y2="196" stroke="#f56565" stroke-opacity="0.72"/>
-          <line x1="140" y1="176" x2="108" y2="96" stroke="#f56565" stroke-opacity="0.72"/>
-        </g>
-        <!-- Winning Available Route -->
-        <line x1="140" y1="176" x2="236" y2="96" stroke="#68d391" stroke-opacity="0.95" stroke-width="2.6" stroke-dasharray="6 4"/>
-
-        <!-- Home Origin Dot (Råsunda) -->
-        <circle cx="140" cy="176" r="9.5" fill="#38b2ac" opacity="0.3"/>
-        <circle cx="140" cy="176" r="4.8" fill="#e6fffa" stroke="#00708d" stroke-width="2"/>
-        <text x="140" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#bfe8f2">Råsunda</text>
-
-        <!-- Booked / Full Station Pins (X) -->
-        <g transform="translate(164, 138)">
-          <circle r="8.5" fill="#3b1d26" stroke="#f56565" stroke-width="1.6"/>
-          <line x1="-3.2" y1="-3.2" x2="3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-          <line x1="3.2" y1="-3.2" x2="-3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-        </g>
-        <g transform="translate(90, 144)">
-          <circle r="8.5" fill="#3b1d26" stroke="#f56565" stroke-width="1.6"/>
-          <line x1="-3.2" y1="-3.2" x2="3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-          <line x1="3.2" y1="-3.2" x2="-3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-        </g>
-        <g transform="translate(82, 208)">
-          <circle r="8.5" fill="#3b1d26" stroke="#f56565" stroke-width="1.6"/>
-          <line x1="-3.2" y1="-3.2" x2="3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-          <line x1="3.2" y1="-3.2" x2="-3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-        </g>
-        <g transform="translate(206, 196)">
-          <circle r="8.5" fill="#3b1d26" stroke="#f56565" stroke-width="1.6"/>
-          <line x1="-3.2" y1="-3.2" x2="3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-          <line x1="3.2" y1="-3.2" x2="-3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-        </g>
-        <g transform="translate(108, 96)">
-          <circle r="8.5" fill="#3b1d26" stroke="#f56565" stroke-width="1.6"/>
-          <line x1="-3.2" y1="-3.2" x2="3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-          <line x1="3.2" y1="-3.2" x2="-3.2" y2="3.2" stroke="#feb2b2" stroke-width="2.1" stroke-linecap="round"/>
-        </g>
-
-        <!-- Available Station Pin (Checkmark + Glow) -->
-        <g transform="translate(236, 96)">
-          <circle r="18" fill="#48bb78" opacity="0.26"/>
-          <circle r="11" fill="#1e563b" stroke="#68d391" stroke-width="2"/>
-          <path d="M -5 0.5 L -1.2 4.2 L 5.2 -3.2" fill="none" stroke="#e6fffa" stroke-opacity="1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        </g>
-
-        <!-- Callout Pill for Available Car -->
-        <g transform="translate(148, 42)">
-          <rect x="0" y="0" width="170" height="24" rx="12" fill="#153c31" stroke="#68d391" stroke-width="1.2"/>
-          <circle cx="13" cy="12" r="3.6" fill="#68d391"/>
-          <text x="23" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#e6fffa">Corolla T/S · Available</text>
-        </g>
-
-        <!-- Map Header Badge -->
-        <rect x="12" y="12" width="122" height="22" rx="6" fill="#091824" stroke="#389fb5" stroke-opacity="0.55" stroke-width="1"/>
-        <text x="21" y="26.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#7fd4e6">kinto-share CLI</text>
-
-        <!-- Bottom Status Bar inside Map Card -->
-        <rect x="12" y="232" width="308" height="28" rx="7" fill="#091824" stroke="#389fb5" stroke-opacity="0.38"/>
-        <text x="22" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#9bd6e4">Dec 24-30</text>
-        <text x="92" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#f28482">5 booked</text>
-        <text x="156" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#68d391">1 open</text>
-        <text x="214" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#fbd38d">--pets</text>
-        <path d="M 258 246.5 L 261.2 249.5 L 267.5 243" fill="none" stroke="#68d391" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Stockholms Stadshus (City Hall) -->
+      <rect x="52" y="176" width="88" height="46" fill="#1b3547"/>
+      <rect x="50" y="172" width="92" height="5" fill="#d7e8f3" opacity="0.75"/>
+      <!-- City Hall Tower -->
+      <rect x="116" y="102" width="24" height="120" fill="#1d394d"/>
+      <!-- Lantern cupola & Golden Three Crowns Spire -->
+      <rect x="119" y="92" width="18" height="11" fill="#23455c"/>
+      <path d="M 118 92 Q 128 80 138 92 Z" fill="#2a546b"/>
+      <line x1="128" y1="68" x2="128" y2="84" stroke="#f6e05e" stroke-opacity="1" stroke-width="2"/>
+      <circle cx="128" cy="70" r="2.6" fill="#f6e05e"/>
+      <line x1="123" y1="73" x2="133" y2="73" stroke="#f6e05e" stroke-opacity="1" stroke-width="1.6"/>
+      <!-- City Hall Arches & Warm Windows -->
+      <g fill="#fbd38d" opacity="0.82">
+        <rect x="60" y="186" width="5" height="9" rx="1"/>
+        <rect x="70" y="186" width="5" height="9" rx="1"/>
+        <rect x="80" y="186" width="5" height="9" rx="1"/>
+        <rect x="90" y="186" width="5" height="9" rx="1"/>
+        <rect x="100" y="186" width="5" height="9" rx="1"/>
+        <rect x="125" y="114" width="6" height="8" rx="1"/>
+        <rect x="125" y="132" width="6" height="8" rx="1"/>
       </g>
 
-      <!-- Crisp Outer Border of Map Card -->
-      <rect x="0" y="0" width="332" height="272" rx="14" fill="none" stroke="#389fb5" stroke-opacity="0.55" stroke-width="1.2"/>
+      <!-- Gamla Stan + Riddarholmskyrkan Spire -->
+      <rect x="148" y="184" width="38" height="38" fill="#142f42"/>
+      <polygon points="146,184 167,168 188,184" fill="#1b3c52"/>
+      <rect x="184" y="170" width="26" height="52" fill="#183548"/>
+      <!-- Tall Gothic Spire -->
+      <polygon points="190,170 197,104 204,170" fill="#1e4259"/>
+      <line x1="197" y1="94" x2="197" y2="108" stroke="#cbd5e1" stroke-opacity="0.85" stroke-width="1.6"/>
+
+      <rect x="210" y="188" width="34" height="34" fill="#122b3d"/>
+      <polygon points="208,188 227,175 246,188" fill="#18384d"/>
+      <rect x="244" y="196" width="32" height="26" fill="#102838"/>
+
+      <!-- Warm Gamla Stan Windows -->
+      <g fill="#fbd38d" opacity="0.72">
+        <rect x="22" y="192" width="4" height="6"/>
+        <rect x="34" y="192" width="4" height="6"/>
+        <rect x="156" y="193" width="4" height="6"/>
+        <rect x="168" y="193" width="4" height="6"/>
+        <rect x="194" y="184" width="4" height="7"/>
+        <rect x="218" y="197" width="4" height="6"/>
+        <rect x="230" y="197" width="4" height="6"/>
+        <rect x="254" y="204" width="4" height="5"/>
+      </g>
+
+      <!-- Soft Golden Water Reflections under Stockholm -->
+      <g fill="#fbd38d" opacity="0.22">
+        <rect x="64" y="224" width="16" height="2" rx="1"/>
+        <rect x="92" y="226" width="12" height="2" rx="1"/>
+        <rect x="122" y="224" width="14" height="2" rx="1"/>
+        <rect x="158" y="227" width="14" height="2" rx="1"/>
+        <rect x="192" y="225" width="10" height="2" rx="1"/>
+      </g>
     </g>
 
     <!-- ===================================================== -->
-    <!-- RIGHT SCENE: Toyota Corolla Touring Sports + Tree     -->
+    <!-- RIGHT BACKGROUND: SUNDSVALL (Berget + Sundsvallsbron) -->
+    <!-- ===================================================== -->
+    <g>
+      <!-- Södra Berget & Norra Berget Snowy Hills -->
+      <path d="M 615 224 Q 710 156 808 182 Q 882 142 960 166 L 960 238 L 615 238 Z" fill="#1b4359"/>
+      <path d="M 675 186 Q 735 162 792 180 Q 868 148 958 168 L 958 184 Q 870 164 795 194 Q 730 176 675 186 Z" fill="#c7dfee" opacity="0.55"/>
+
+      <!-- Snowy Pines along Berget Slope -->
+      <g>
+        <polygon points="878,194 888,162 898,194" fill="#133f36"/>
+        <polygon points="884,173 888,162 892,173" fill="#e6f3fa"/>
+        <polygon points="902,190 914,154 926,190" fill="#164b41"/>
+        <polygon points="909,166 914,154 919,166" fill="#e6f3fa"/>
+        <polygon points="932,196 942,168 952,196" fill="#123a32"/>
+        <polygon points="938,178 942,168 946,178" fill="#e6f3fa"/>
+      </g>
+
+      <!-- Sundsvallsfjärden Dark Fjord Water -->
+      <rect x="650" y="214" width="310" height="32" fill="#0c2334"/>
+
+      <!-- Stenstan Waterfront Buildings (Left side of Sundsvall bay) -->
+      <g>
+        <rect x="662" y="196" width="24" height="20" fill="#173447"/>
+        <rect x="688" y="190" width="28" height="26" fill="#1b3b50"/>
+        <polygon points="687,190 702,181 717,190" fill="#21465e"/>
+        <rect x="718" y="198" width="22" height="18" fill="#153042"/>
+        <g fill="#fbd38d" opacity="0.78">
+          <rect x="668" y="202" width="3.5" height="5"/>
+          <rect x="676" y="202" width="3.5" height="5"/>
+          <rect x="694" y="197" width="3.5" height="5"/>
+          <rect x="704" y="197" width="3.5" height="5"/>
+          <rect x="724" y="203" width="3.5" height="5"/>
+        </g>
+      </g>
+
+      <!-- Iconic Sundsvallsbron (Sundsvall Bridge) sweeping across the fjord -->
+      <g>
+        <!-- Slender sculpted bridge piers standing in the fjord -->
+        <polygon points="752,202 758,202 756,226 750,226" fill="#9fb6c7"/>
+        <polygon points="804,195 811,195 809,226 802,226" fill="#b4c8d6"/>
+        <polygon points="862,193 869,193 867,226 860,226" fill="#b4c8d6"/>
+        <polygon points="916,198 922,198 920,226 914,226" fill="#9fb6c7"/>
+
+        <!-- Sweeping curved box-girder bridge deck -->
+        <path d="M 718 208 Q 838 182 960 202 L 960 209 Q 838 190 718 213 Z" fill="#d9e7f0"/>
+        <path d="M 718 212 Q 838 189 960 208 L 960 211 Q 838 192 718 214 Z" fill="#7c96a8"/>
+
+        <!-- Warm Bridge Streetlight Dots & Reflections -->
+        <g fill="#ffe899">
+          <circle cx="742" cy="202" r="1.7"/>
+          <circle cx="768" cy="197" r="1.7"/>
+          <circle cx="796" cy="193" r="1.8"/>
+          <circle cx="826" cy="190" r="1.8"/>
+          <circle cx="856" cy="190" r="1.8"/>
+          <circle cx="886" cy="192" r="1.8"/>
+          <circle cx="916" cy="195" r="1.7"/>
+          <circle cx="944" cy="199" r="1.7"/>
+        </g>
+        <g fill="#ffe899" opacity="0.24">
+          <rect x="764" y="222" width="10" height="1.8" rx="1"/>
+          <rect x="794" y="224" width="12" height="1.8" rx="1"/>
+          <rect x="824" y="222" width="12" height="1.8" rx="1"/>
+          <rect x="854" y="224" width="12" height="1.8" rx="1"/>
+          <rect x="884" y="222" width="10" height="1.8" rx="1"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================== -->
+    <!-- MIDGROUND SNOW HILLS, PINES & WINTER E4 ROAD          -->
+    <!-- ===================================================== -->
+    <path d="M 0 238 Q 220 222 480 232 T 960 226 L 960 320 L 0 320 Z" fill="#e6f2fa"/>
+    <path d="M 0 256 Q 280 244 560 254 T 960 248 L 960 320 L 0 320 Z" fill="#d1e5f2"/>
+
+    <!-- Framing Snow-Dusted Pine Trees -->
+    <g>
+      <!-- Left foreground pines -->
+      <polygon points="18,252 38,186 58,252" fill="#14443b"/>
+      <polygon points="25,226 38,186 51,226" fill="#1d5f52"/>
+      <polygon points="32,202 38,186 44,202" fill="#eef6fb"/>
+
+      <polygon points="56,254 70,210 84,254" fill="#10362f"/>
+      <polygon points="65,224 70,210 75,224" fill="#eef6fb"/>
+
+      <polygon points="146,246 158,208 170,246" fill="#15473e"/>
+      <polygon points="154,220 158,208 162,220" fill="#eef6fb"/>
+
+      <!-- Right foreground pines -->
+      <polygon points="884,254 904,192 924,254" fill="#14443b"/>
+      <polygon points="891,228 904,192 917,228" fill="#1e6255"/>
+      <polygon points="898,207 904,192 910,207" fill="#eef6fb"/>
+
+      <polygon points="920,256 934,214 948,256" fill="#10362f"/>
+      <polygon points="929,226 934,214 939,226" fill="#eef6fb"/>
+    </g>
+
+    <!-- Winter Road (E4 across full banner) -->
+    <path d="M 0 278 Q 480 264 960 276 L 960 320 L 0 320 Z" fill="#293b48"/>
+    <path d="M 16 298 Q 480 284 944 296" fill="none" stroke="#dcebf4" stroke-opacity="0.58" stroke-width="2.8" stroke-dasharray="18 14"/>
+
+    <!-- ===================================================== -->
+    <!-- CENTERPIECE HERO: BIG TOYOTA COROLLA TOURING SPORTS   -->
+    <!-- + CHRISTMAS TREE + CORGI INSIDE REAR WINDOW           -->
     <!-- ===================================================== -->
 
-    <!-- Soft Layered Headlight Beam -->
-    <polygon points="758,215 960,192 960,264 758,236" fill="#ffe799" opacity="0.14"/>
-    <polygon points="758,217 875,204 875,252 758,235" fill="#ffe799" opacity="0.16"/>
+    <!-- Soft Layered Headlight Beam shining right toward Sundsvall -->
+    <polygon points="712,202 960,174 960,264 712,228" fill="#ffe799" opacity="0.14"/>
+    <polygon points="712,205 860,190 860,248 712,226" fill="#ffe799" opacity="0.18"/>
 
     <!-- Ground Shadow under Corolla -->
-    <ellipse cx="598" cy="274" rx="164" ry="11" fill="#132533" opacity="0.45"/>
+    <ellipse cx="478" cy="278" rx="236" ry="13" fill="#0f202c" opacity="0.48"/>
 
-    <!-- Christmas Tree Strapped to Corolla Roof Rack -->
-    <g transform="translate(470, 102)">
+    <!-- Christmas Tree Strapped to Roof Rack -->
+    <g transform="translate(292, 54)">
       <!-- Roof rails & crossbars -->
-      <rect x="34" y="58" width="146" height="4.5" rx="2" fill="#334155"/>
-      <rect x="52" y="54" width="7" height="8" rx="1.5" fill="#1e293b"/>
-      <rect x="150" y="54" width="7" height="8" rx="1.5" fill="#1e293b"/>
+      <rect x="44" y="80" width="212" height="6" rx="3" fill="#334155"/>
+      <rect x="72" y="74" width="10" height="11" rx="2" fill="#1e293b"/>
+      <rect x="216" y="74" width="10" height="11" rx="2" fill="#1e293b"/>
 
       <!-- Trunk -->
-      <rect x="172" y="34" width="18" height="12" rx="2" fill="#7c4d2b"/>
-      <!-- Tree foliage (dark pine base + lighter upper highlight) -->
-      <path d="M 176 18 L 128 12 L 140 24 L 84 18 L 98 30 L 34 36 L 96 46 L 82 54 L 142 52 L 130 58 L 176 54 Z" fill="#165742"/>
-      <path d="M 174 20 L 130 14 L 140 25 L 86 20 L 98 31 L 39 36 L 96 41 L 138 40 L 174 42 Z" fill="#21785a"/>
-      <!-- Snow dust on top edge -->
-      <path d="M 168 19 L 130 14 L 140 23 L 90 20 L 98 28 L 44 34" fill="none" stroke="#edf6fb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+      <rect x="246" y="45" width="26" height="17" rx="3" fill="#7c4d2b"/>
+
+      <!-- Tree foliage (two-tone pine layers) -->
+      <path d="M 252 22 L 182 13 L 200 30 L 118 22 L 138 39 L 44 48 L 136 62 L 115 73 L 202 70 L 184 79 L 252 74 Z" fill="#155440"/>
+      <path d="M 248 25 L 184 16 L 198 32 L 122 25 L 138 40 L 52 48 L 136 55 L 198 54 L 248 56 Z" fill="#21795b"/>
+
+      <!-- Snow Dusting Along Top Pine Branches -->
+      <path d="M 242 24 L 186 16 L 199 30 L 126 25 L 138 38 L 58 46" fill="none" stroke="#eef6fb" stroke-opacity="0.92" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 
       <!-- Red Tie-down Straps -->
-      <line x1="86" y1="24" x2="84" y2="58" stroke="#e53e3e" stroke-opacity="1" stroke-width="2.8"/>
-      <line x1="146" y1="20" x2="148" y2="58" stroke="#e53e3e" stroke-opacity="1" stroke-width="2.8"/>
+      <line x1="122" y1="31" x2="119" y2="80" stroke="#e53e3e" stroke-opacity="1" stroke-width="3.6"/>
+      <line x1="210" y1="25" x2="213" y2="80" stroke="#e53e3e" stroke-opacity="1" stroke-width="3.6"/>
 
-      <!-- Festive Ornaments -->
-      <circle cx="72" cy="37" r="3.6" fill="#e53e3e"/>
-      <circle cx="106" cy="31" r="3.4" fill="#f6e05e"/>
-      <circle cx="122" cy="44" r="3.6" fill="#e53e3e"/>
-      <circle cx="152" cy="34" r="3.6" fill="#63b3ed"/>
-      <circle cx="164" cy="45" r="3.2" fill="#f6e05e"/>
+      <!-- Christmas Ornaments -->
+      <circle cx="98" cy="49" r="5" fill="#e53e3e"/>
+      <circle cx="148" cy="41" r="4.8" fill="#f6e05e"/>
+      <circle cx="174" cy="59" r="5" fill="#e53e3e"/>
+      <circle cx="218" cy="44" r="5" fill="#63b3ed"/>
+      <circle cx="234" cy="61" r="4.5" fill="#f6e05e"/>
+
       <!-- Gold Star at Tree Tip -->
-      <polygon points="26,36 31,33 33,28 35,33 40,36 35,38 33,43 31,38" fill="#fbd38d"/>
+      <polygon points="32,48 40,44 43,36 46,44 54,48 46,52 43,60 40,52" fill="#fbd38d"/>
     </g>
 
-    <!-- Toyota Corolla Touring Sports (Kombi) -->
-    <g transform="translate(420, 148)">
-      <!-- Main White/Pearl Kombi Body -->
+    <!-- Big Toyota Corolla Touring Sports (Kombi) -->
+    <g transform="translate(226, 120)">
+      <!-- Main Pearl-White Touring Sports Body -->
       <path d="
-        M 26 96
-        L 18 82
-        C 16 70, 22 50, 36 32
-        L 56 18
-        C 64 14, 78 13, 108 13
-        L 196 14
-        C 214 14, 232 22, 256 44
-        L 318 52
-        C 332 54, 341 62, 344 74
-        L 346 92
-        C 346 100, 340 105, 330 106
-        L 298 107
-        L 292 84
-        C 288 73, 278 68, 265 68
-        C 251 68, 241 74, 237 86
-        L 232 108
-        L 106 108
-        L 101 86
-        C 97 74, 87 68, 74 68
-        C 60 68, 50 74, 46 86
-        L 41 105
-        L 30 103
-        C 27 102, 26 99, 26 96 Z"
-        fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3"/>
+        M 36 132
+        L 24 112
+        C 22 95, 31 68, 52 43
+        L 80 23
+        C 92 17, 112 16, 156 16
+        L 286 18
+        C 312 18, 338 30, 372 60
+        L 462 71
+        C 482 74, 496 86, 500 103
+        L 503 128
+        C 503 139, 494 146, 480 148
+        L 432 149
+        L 424 116
+        C 418 100, 404 93, 386 93
+        C 366 93, 352 102, 346 118
+        L 338 150
+        L 154 150
+        L 146 118
+        C 140 102, 126 93, 108 93
+        C 88 93, 74 102, 68 118
+        L 60 146
+        L 44 142
+        C 39 140, 37 136, 36 132 Z"
+        fill="#f2f6fa" stroke="#94a3b8" stroke-width="1.5"/>
 
-      <!-- Subtle Lower Body Shading for Volume -->
-      <path d="M 24 80 L 344 80 L 345 94 C 344 101, 338 105, 329 106 L 298 107 L 292 84 C 288 73, 278 68, 265 68 C 251 68, 241 74, 237 86 L 232 107 L 106 107 L 101 86 C 97 74, 87 68, 74 68 C 60 68, 50 74, 46 86 L 41 104 L 28 101 Z" fill="#dbe5ee"/>
+      <!-- Lower Body Shading -->
+      <path d="M 32 110 L 499 110 L 501 130 C 499 140, 491 146, 478 148 L 432 149 L 424 116 C 418 100, 404 93, 386 93 C 366 93, 352 102, 346 118 L 338 149 L 154 149 L 146 118 C 140 102, 126 93, 108 93 C 88 93, 74 102, 68 118 L 60 145 L 40 140 Z" fill="#dae4ee"/>
 
-      <!-- Upper Hood / Roof Specular Highlight -->
-      <path d="M 64 16 L 196 17 L 248 45 L 315 54 L 312 58 L 246 49 L 194 20 L 64 19 Z" fill="#ffffff" opacity="0.85"/>
+      <!-- Specular Roof & Hood Highlight -->
+      <path d="M 92 20 L 284 22 L 362 62 L 458 74 L 454 79 L 358 67 L 280 26 L 92 24 Z" fill="#ffffff" opacity="0.88"/>
 
-      <!-- Integrated Rear Hatch Spoiler -->
-      <path d="M 46 24 L 62 15 L 68 18 L 52 26 Z" fill="#cbd5e1"/>
+      <!-- Integrated Rear Spoiler -->
+      <path d="M 65 32 L 88 19 L 97 23 L 74 35 Z" fill="#cbd5e1"/>
 
-      <!-- Lower Dark Trim Skirt & Front Grille -->
-      <path d="M 105 103 L 233 103 L 232 109 L 106 109 Z" fill="#1e293b"/>
-      <path d="M 326 83 L 345 83 L 345 97 L 322 100 Z" fill="#1e293b"/>
-      <path d="M 19 88 L 36 90 L 38 103 L 24 101 Z" fill="#1e293b"/>
+      <!-- Dark Lower Rocker Trim & Bumpers -->
+      <path d="M 152 142 L 340 142 L 338 151 L 154 151 Z" fill="#1e293b"/>
+      <path d="M 472 115 L 501 115 L 501 135 L 467 139 Z" fill="#1e293b"/>
+      <path d="M 26 121 L 51 124 L 54 143 L 34 140 Z" fill="#1e293b"/>
 
-      <!-- Corolla 3-Pane Kombi Greenhouse Windows -->
+      <!-- Corolla 3-Pane Greenhouse Base -->
       <path d="
-        M 48 45
-        L 66 24
-        C 74 20, 86 19, 110 19
-        L 194 20
-        C 208 20, 224 28, 244 46
-        L 48 48 Z"
-        fill="#1e3c4e"/>
+        M 68 64
+        L 94 33
+        C 106 27, 124 25, 160 25
+        L 282 27
+        C 303 27, 326 38, 355 64
+        L 68 68 Z"
+        fill="#1b3748"/>
 
-      <!-- Window Reflection Slices -->
-      <path d="M 176 22 L 204 24 L 190 45 L 170 45 Z" fill="#6cc5db" opacity="0.24"/>
-      <path d="M 118 22 L 146 22 L 136 45 L 112 45 Z" fill="#6cc5db" opacity="0.18"/>
-      <path d="M 68 24 L 94 22 L 86 45 L 55 45 Z" fill="#6cc5db" opacity="0.14"/>
+      <!-- Warm Cozy Interior Glow inside Rear Passenger Window (where Corgi rides!) -->
+      <path d="M 150 28 L 244 28 L 238 67 L 138 67 Z" fill="#2c4959"/>
+      <ellipse cx="192" cy="48" rx="38" ry="15" fill="#fbd38d" opacity="0.20"/>
 
-      <!-- Window Pillars (B & C) -->
-      <path d="M 164 19 L 171 19 L 166 48 L 159 48 Z" fill="#152430"/>
-      <path d="M 103 19 L 111 19 L 102 48 L 94 48 Z" fill="#152430"/>
+      <!-- Subtle Driver Silhouette in Front Window -->
+      <g fill="#122533" opacity="0.72">
+        <circle cx="290" cy="44" r="9.5"/>
+        <path d="M 272 67 C 274 54, 304 54, 308 67 Z"/>
+      </g>
+
+      <!-- Window Reflection Slices (Rear Cargo & Front) -->
+      <path d="M 96 34 L 134 31 L 122 65 L 78 65 Z" fill="#6cc5db" opacity="0.16"/>
+      <path d="M 264 30 L 306 33 L 284 65 L 254 65 Z" fill="#6cc5db" opacity="0.20"/>
+
+      <!-- =================================================== -->
+      <!-- PEMBROKE WELSH CORGI RIDING INSIDE REAR WINDOW!     -->
+      <!-- =================================================== -->
+      <g transform="translate(159, 30) scale(0.84)">
+        <!-- Big Pointy Corgi Ears (peeking happily in window) -->
+        <path d="M 21 20 L 9 -3 C 19 -4, 29 5, 34 16 Z" fill="#e5953e"/>
+        <path d="M 22 17 L 14 2 C 20 2, 26 8, 29 15 Z" fill="#f7c8b6"/>
+        <path d="M 48 16 L 62 -2 C 68 4, 66 16, 56 24 Z" fill="#e5953e"/>
+        <path d="M 49 16 L 58 4 C 62 8, 60 15, 53 21 Z" fill="#f7c8b6"/>
+
+        <!-- Corgi Head -->
+        <ellipse cx="40" cy="30" rx="22" ry="18" fill="#e5953e"/>
+
+        <!-- White Forehead Blaze & Fluffy Cheeks/Muzzle -->
+        <path d="M 38 13 L 43 13 L 45 29 L 36 29 Z" fill="#ffffff"/>
+        <ellipse cx="41" cy="38" rx="16" ry="10.5" fill="#ffffff"/>
+        <ellipse cx="47" cy="36" rx="10" ry="7" fill="#ffffff"/>
+
+        <!-- Expressive Happy Eyes (looking forward/out!) -->
+        <circle cx="31" cy="27" r="3" fill="#1a202c"/>
+        <circle cx="32" cy="26" r="1.1" fill="#ffffff"/>
+        <circle cx="48" cy="27" r="3" fill="#1a202c"/>
+        <circle cx="49" cy="26" r="1.1" fill="#ffffff"/>
+
+        <!-- Cute Nose, Smile & Pink Tongue -->
+        <ellipse cx="42" cy="35" rx="4.2" ry="2.9" fill="#1a202c"/>
+        <ellipse cx="43" cy="34.2" rx="1.2" ry="0.7" fill="#718096"/>
+        <path d="M 36 39 Q 42 43.5 47 39" fill="none" stroke="#2d3748" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M 39.5 40.5 Q 42 46 44.5 40.5 Z" fill="#f687b3"/>
+
+        <!-- Tiny Festive Santa Hat Perched Between Ears -->
+        <path d="M 27 14 C 31 -2, 47 -3, 54 9 L 50 14 Z" fill="#c53030"/>
+        <rect x="25" y="11" width="28" height="5.2" rx="2.6" fill="#ffffff"/>
+        <circle cx="55" cy="9" r="3.8" fill="#ffffff"/>
+
+        <!-- Cozy Red Knit Scarf & White Chest inside Window -->
+        <path d="M 23 44 Q 41 52 59 44 L 61 48 L 21 48 Z" fill="#c53030"/>
+        <line x1="31" y1="45" x2="32" y2="48" stroke="#f6e05e" stroke-opacity="1" stroke-width="1.8"/>
+        <line x1="43" y1="46" x2="43" y2="49" stroke="#f6e05e" stroke-opacity="1" stroke-width="1.8"/>
+        <line x1="53" y1="45" x2="52" y2="48" stroke="#f6e05e" stroke-opacity="1" stroke-width="1.8"/>
+
+        <!-- Little White Corgi Paws Resting Right on the Window Sill! -->
+        <ellipse cx="27" cy="48" rx="7" ry="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+        <ellipse cx="55" cy="48" rx="7" ry="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+      </g>
+
+      <!-- Window Pillars (B & C) drawn neatly over window edges -->
+      <path d="M 240 26 L 250 26 L 243 68 L 233 68 Z" fill="#152430"/>
+      <path d="M 148 26 L 158 26 L 146 68 L 136 68 Z" fill="#152430"/>
+
+      <!-- Window Sill Trim Line -->
+      <path d="M 66 67 L 356 66" fill="none" stroke="#334155" stroke-opacity="0.9" stroke-width="2.4"/>
 
       <!-- Character Crease & Door Seams -->
-      <path d="M 46 57 L 310 59" fill="none" stroke="#94a3b8" stroke-width="1.1" opacity="0.75"/>
-      <line x1="164" y1="48" x2="161" y2="100" stroke="#94a3b8" stroke-width="1" opacity="0.65"/>
-      <line x1="230" y1="47" x2="233" y2="74" stroke="#94a3b8" stroke-width="1" opacity="0.55"/>
+      <path d="M 64 82 L 452 85" fill="none" stroke="#94a3b8" stroke-opacity="0.75" stroke-width="1.3"/>
+      <line x1="239" y1="68" x2="235" y2="140" stroke="#94a3b8" stroke-opacity="0.7" stroke-width="1.2"/>
+      <line x1="335" y1="67" x2="339" y2="104" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.1"/>
 
       <!-- Door Handles -->
-      <rect x="122" y="55" width="14" height="3.5" rx="1.7" fill="#64748b"/>
-      <rect x="184" y="55" width="14" height="3.5" rx="1.7" fill="#64748b"/>
+      <rect x="176" y="79" width="20" height="4.8" rx="2.4" fill="#64748b"/>
+      <rect x="268" y="79" width="20" height="4.8" rx="2.4" fill="#64748b"/>
 
       <!-- Side Mirror -->
-      <path d="M 228 45 L 241 42 L 242 49 L 228 50 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+      <path d="M 332 64 L 352 59 L 353 69 L 332 71 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.1"/>
 
-      <!-- KINTO Teal Accent Stripe & Badge -->
-      <path d="M 108 88 L 228 88" stroke="#00708d" stroke-width="3.2" stroke-linecap="round"/>
-      <circle cx="115" cy="76" r="3" fill="#00708d"/>
-      <text x="122" y="79" font-family="system-ui, -apple-system, sans-serif" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#00708d">KINTO</text>
+      <!-- KINTO Teal Door Accent & Clean Badge -->
+      <line x1="158" y1="124" x2="332" y2="124" stroke="#00708d" stroke-opacity="1" stroke-width="4.2"/>
+      <circle cx="168" cy="108" r="4" fill="#00708d"/>
+      <text x="178" y="112" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#00708d">KINTO</text>
 
-      <!-- Headlight -->
-      <path d="M 312 58 L 338 61 L 342 70 L 319 68 Z" fill="#fff3b0" stroke="#d69e2e" stroke-width="0.9"/>
+      <!-- Sharp Corolla Angled Headlight -->
+      <path d="M 454 80 L 491 84 L 497 97 L 464 94 Z" fill="#fff3b0" stroke="#d69e2e" stroke-width="1"/>
 
-      <!-- Tail Light -->
-      <path d="M 24 55 L 44 52 L 42 63 L 21 65 Z" fill="#e53e3e"/>
-      <path d="M 22 61 L 41 59" stroke="#feb2b2" stroke-width="1.4"/>
+      <!-- Red Wrap-around Tail Light -->
+      <path d="M 33 76 L 62 72 L 59 87 L 29 90 Z" fill="#e53e3e"/>
+      <line x1="31" y1="84" x2="58" y2="81" stroke="#feb2b2" stroke-opacity="1" stroke-width="1.8"/>
 
       <!-- Rear Wheel -->
-      <g transform="translate(74, 102)">
-        <circle r="24" fill="#1a202c"/>
-        <circle r="15.5" fill="#dce5ee" stroke="#64748b" stroke-width="1.5"/>
-        <circle r="5" fill="#334155"/>
-        <g stroke="#475569" stroke-width="2">
-          <line x1="0" y1="-14" x2="0" y2="-5"/>
-          <line x1="13" y1="-4" x2="5" y2="-1.5"/>
-          <line x1="8" y1="11" x2="3" y2="4"/>
-          <line x1="-8" y1="11" x2="-3" y2="4"/>
-          <line x1="-13" y1="-4" x2="-5" y2="-1.5"/>
-        </g>
+      <g transform="translate(108, 142)">
+        <circle r="34" fill="#1a202c"/>
+        <circle r="22" fill="#dce5ee" stroke="#64748b" stroke-width="2"/>
+        <circle r="7" fill="#334155"/>
+        <line x1="0" y1="-20" x2="0" y2="-7" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="19" y1="-6" x2="7" y2="-2" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="12" y1="16" x2="4" y2="6" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="-12" y1="16" x2="-4" y2="6" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="-19" y1="-6" x2="-7" y2="-2" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
       </g>
 
       <!-- Front Wheel -->
-      <g transform="translate(265, 102)">
-        <circle r="24" fill="#1a202c"/>
-        <circle r="15.5" fill="#dce5ee" stroke="#64748b" stroke-width="1.5"/>
-        <circle r="5" fill="#334155"/>
-        <g stroke="#475569" stroke-width="2">
-          <line x1="0" y1="-14" x2="0" y2="-5"/>
-          <line x1="13" y1="-4" x2="5" y2="-1.5"/>
-          <line x1="8" y1="11" x2="3" y2="4"/>
-          <line x1="-8" y1="11" x2="-3" y2="4"/>
-          <line x1="-13" y1="-4" x2="-5" y2="-1.5"/>
-        </g>
+      <g transform="translate(386, 142)">
+        <circle r="34" fill="#1a202c"/>
+        <circle r="22" fill="#dce5ee" stroke="#64748b" stroke-width="2"/>
+        <circle r="7" fill="#334155"/>
+        <line x1="0" y1="-20" x2="0" y2="-7" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="19" y1="-6" x2="7" y2="-2" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="12" y1="16" x2="4" y2="6" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="-12" y1="16" x2="-4" y2="6" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
+        <line x1="-19" y1="-6" x2="-7" y2="-2" stroke="#475569" stroke-opacity="1" stroke-width="2.6"/>
       </g>
     </g>
 
-    <!-- ===================================================== -->
-    <!-- FOREGROUND HERO: Pembroke Welsh Corgi + Presents      -->
-    <!-- ===================================================== -->
-
-    <!-- Wrapped Christmas Gifts near Corolla Rear -->
-    <g transform="translate(380, 242)">
-      <rect x="0" y="6" width="22" height="20" rx="2.5" fill="#c53030"/>
-      <rect x="9" y="6" width="4" height="20" fill="#f6e05e"/>
-      <rect x="0" y="14" width="22" height="3.5" fill="#f6e05e"/>
-      <path d="M 11 6 C 7 1, 3 5, 9 6 M 11 6 C 15 1, 19 5, 13 6" fill="none" stroke="#f6e05e" stroke-width="1.8"/>
-
-      <rect x="19" y="13" width="17" height="13" rx="2" fill="#00708d"/>
-      <rect x="26" y="13" width="3" height="13" fill="#fed7d7"/>
-      <rect x="19" y="18" width="17" height="2.8" fill="#fed7d7"/>
-    </g>
-
-    <!-- Corgi Ground Shadow -->
-    <ellipse cx="834" cy="276" rx="44" ry="8" fill="#132533" opacity="0.34"/>
-
-    <!-- Pembroke Welsh Corgi (Sitting Happily in Snow) -->
-    <g transform="translate(784, 171)">
-      <!-- Golden-Fawn Corgi Body -->
-      <ellipse cx="56" cy="76" rx="30" ry="22" fill="#e5953e"/>
-      <ellipse cx="58" cy="83" rx="26" ry="14" fill="#d17c28" opacity="0.55"/>
-      <!-- Fluffy White Corgi Butt Tuft -->
-      <circle cx="82" cy="71" r="9.5" fill="#fffaf0"/>
-      <circle cx="86" cy="66" r="5" fill="#fffaf0"/>
-
-      <!-- Back Leg & White Paw -->
-      <ellipse cx="64" cy="94" rx="12" ry="7" fill="#d17c28"/>
-      <ellipse cx="56" cy="98" rx="9" ry="5" fill="#ffffff"/>
-
-      <!-- Fluffy White Chest Ruff -->
-      <path d="M 22 60 C 16 74, 20 92, 34 95 C 48 96, 54 84, 52 68 C 50 56, 30 52, 22 60 Z" fill="#ffffff"/>
-
-      <!-- Short Front Corgi Legs & Paws -->
-      <rect x="24" y="79" width="10" height="20" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
-      <ellipse cx="27" cy="99" rx="7.5" ry="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
-      <rect x="38" y="80" width="10" height="20" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
-      <ellipse cx="41" cy="100" rx="7.5" ry="4.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.7"/>
-
-      <!-- Cozy Red Knit Christmas Scarf -->
-      <path d="M 20 58 Q 37 68 55 58 L 57 65 Q 37 76 18 65 Z" fill="#c53030"/>
-      <path d="M 46 63 L 58 79 L 49 82 L 40 67 Z" fill="#e53e3e"/>
-      <line x1="25" y1="62" x2="27" y2="67" stroke="#f6e05e" stroke-width="1.8"/>
-      <line x1="36" y1="65" x2="36" y2="70" stroke="#f6e05e" stroke-width="1.8"/>
-      <line x1="48" y1="73" x2="54" y2="71" stroke="#f6e05e" stroke-width="1.8"/>
-
-      <!-- Big Iconic Corgi Ears -->
-      <path d="M 20 27 L 6 2 C 16 -1, 28 8, 33 21 Z" fill="#e5953e"/>
-      <path d="M 21 24 L 12 7 C 18 7, 25 13, 28 21 Z" fill="#f7c8b6"/>
-      <path d="M 44 22 L 58 2 C 65 7, 63 20, 54 30 Z" fill="#e5953e"/>
-      <path d="M 46 22 L 55 8 C 59 12, 57 19, 51 27 Z" fill="#f7c8b6"/>
-
-      <!-- Corgi Head -->
-      <ellipse cx="37" cy="41" rx="22" ry="19" fill="#e5953e"/>
-
-      <!-- White Forehead Blaze & Fluffy Cheeks/Muzzle -->
-      <path d="M 35 23 L 39 23 L 41 40 L 33 40 Z" fill="#ffffff"/>
-      <ellipse cx="34" cy="49" rx="16" ry="11" fill="#ffffff"/>
-      <ellipse cx="26" cy="47" rx="10" ry="7.5" fill="#ffffff"/>
-
-      <!-- Expressive Eyes -->
-      <circle cx="27" cy="38" r="3.1" fill="#1a202c"/>
-      <circle cx="26" cy="37" r="1.1" fill="#ffffff"/>
-      <circle cx="44" cy="38" r="3.1" fill="#1a202c"/>
-      <circle cx="43" cy="37" r="1.1" fill="#ffffff"/>
-
-      <!-- Cute Nose, Smile & Happy Pink Tongue -->
-      <ellipse cx="33" cy="46" rx="4.2" ry="3" fill="#1a202c"/>
-      <ellipse cx="32" cy="45.2" rx="1.2" ry="0.7" fill="#718096"/>
-      <path d="M 28 50 Q 33 54 38 50" fill="none" stroke="#2d3748" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M 31 51.8 Q 33 57.5 35.5 51.8 Z" fill="#f687b3"/>
-
-      <!-- Tiny Festive Santa Hat Perched Between Ears -->
-      <path d="M 25 23 C 29 6, 45 5, 52 18 L 48 23 Z" fill="#c53030"/>
-      <rect x="23" y="20" width="27" height="5.5" rx="2.7" fill="#ffffff"/>
-      <circle cx="53" cy="17" r="4" fill="#ffffff"/>
-    </g>
-
-    <!-- Gentle Falling Snowflakes -->
-    <g fill="#ffffff" opacity="0.85">
-      <circle cx="385" cy="42" r="2.2"/>
-      <circle cx="448" cy="76" r="1.6"/>
-      <circle cx="515" cy="32" r="2.0"/>
-      <circle cx="602" cy="58" r="2.4"/>
-      <circle cx="695" cy="36" r="1.8"/>
-      <circle cx="755" cy="84" r="2.2"/>
-      <circle cx="812" cy="118" r="1.7"/>
-      <circle cx="918" cy="96" r="2.1"/>
-      <circle cx="412" cy="134" r="1.8"/>
-      <circle cx="718" cy="132" r="2.0"/>
-      <circle cx="888" cy="148" r="1.6"/>
-      <circle cx="372" cy="202" r="1.5"/>
-      <circle cx="932" cy="212" r="1.8"/>
-      <circle cx="556" cy="92" r="1.5"/>
-      <circle cx="652" cy="88" r="1.9"/>
+    <!-- Gentle Falling Snowflakes Across the Scene -->
+    <g fill="#ffffff" opacity="0.82">
+      <circle cx="92" cy="54" r="2.0"/>
+      <circle cx="176" cy="72" r="1.6"/>
+      <circle cx="272" cy="48" r="2.2"/>
+      <circle cx="328" cy="86" r="1.8"/>
+      <circle cx="432" cy="42" r="2.0"/>
+      <circle cx="536" cy="56" r="2.3"/>
+      <circle cx="628" cy="46" r="1.8"/>
+      <circle cx="718" cy="68" r="2.1"/>
+      <circle cx="808" cy="96" r="1.7"/>
+      <circle cx="912" cy="84" r="2.0"/>
+      <circle cx="212" cy="134" r="1.6"/>
+      <circle cx="662" cy="126" r="1.9"/>
+      <circle cx="786" cy="144" r="1.7"/>
+      <circle cx="118" cy="158" r="1.5"/>
+      <circle cx="848" cy="142" r="1.6"/>
     </g>
   </g>
 </svg>
